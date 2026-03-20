@@ -1,0 +1,143 @@
+patient_id,site_id,visit_date,heart_rate,blood_pressure,consent_signed_date,validation_errors
+SUB-0006,SITE-04,2024-07-20,91.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0007,SITE-02,,82.0,111/88,2024-01-01,Invalid or Missing Visit Date
+SUB-0008,SITE-03,,85.0,140/94,2024-01-01,Invalid or Missing Visit Date
+SUB-0012,SITE-01,03/24/24,95.0,,,Invalid or Missing Visit Date | Invalid Blood Pressure Format
+SUB-0014,SITE-01,10/30/24,90.0,135/68,2024-01-01,Invalid or Missing Visit Date
+SUB-0019,SITE-02,01/05/25,82.0,95/79,2024-01-01,Invalid or Missing Visit Date
+SUB-0023,SITE-05,2024-05-16,105.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0026,SITE-02,2025-01-31,,157/81,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0029,SITE-03,02/10/24,104.0,138/63,2024-01-01,Invalid or Missing Visit Date
+SUB-0032,SITE-04,,93.0,,2024-01-01,Invalid or Missing Visit Date | Invalid Blood Pressure Format
+SUB-0033,SITE-01,2024-07-07,999.0,141/74,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0035,SITE-05,2024-03-28,,156/61,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0036,SITE-01,2024-06-22,-10.0,97/100,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0037,SITE-02,05/23/24,,103/96,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0047,SITE-05,02/04/24,87.0,121/64,2024-01-01,Invalid or Missing Visit Date
+SUB-0050,SITE-01,07/31/24,,151/89,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0051,SITE-05,,117.0,93/92,2024-01-01,Invalid or Missing Visit Date
+SUB-0052,SITE-05,2024-07-08,,93/63,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0054,SITE-04,01/06/24,97.0,101/84,2024-01-01,Invalid or Missing Visit Date
+SUB-0062,SITE-02,,105.0,111/70,,Invalid or Missing Visit Date
+SUB-0069,SITE-03,05/08/24,106.0,139/60,2024-01-01,Invalid or Missing Visit Date
+SUB-0004,SITE-02,2024-01-02,105.0,104/97,2024-01-01,Duplicate Patient ID Detected
+SUB-0078,SITE-03,,61.0,153/92,,Invalid or Missing Visit Date
+SUB-0081,SITE-01,2024-07-15,60.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0083,SITE-04,2024-05-17,64.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0089,SITE-03,,58.0,131/85,2024-01-01,Invalid or Missing Visit Date
+SUB-0090,SITE-04,2024-03-12,73.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0092,SITE-04,2024-03-07,,143/72,,Heart Rate Out of Biological Bounds
+SUB-0098,SITE-02,05/06/24,116.0,109/71,,Invalid or Missing Visit Date
+SUB-0104,SITE-03,2024-10-03,,111/95,,Heart Rate Out of Biological Bounds
+SUB-0106,SITE-02,,92.0,94/84,2024-01-01,Invalid or Missing Visit Date
+SUB-0113,SITE-02,,79.0,140/75,2024-01-01,Invalid or Missing Visit Date
+SUB-0118,SITE-05,2025-02-14,,128/67,,Heart Rate Out of Biological Bounds
+SUB-0119,SITE-01,11/25/24,100.0,135/88,,Invalid or Missing Visit Date
+SUB-0123,SITE-03,2024-11-22,,,2024-01-01,Heart Rate Out of Biological Bounds | Invalid Blood Pressure Format
+SUB-0124,SITE-01,2024-12-22,100.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0125,SITE-05,05/21/24,,98/77,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0126,SITE-04,2024-05-20,,133/67,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0131,SITE-04,11/29/24,102.0,143/80,2024-01-01,Invalid or Missing Visit Date
+SUB-0135,SITE-03,07/14/24,108.0,135/76,2024-01-01,Invalid or Missing Visit Date
+SUB-0137,SITE-01,,,94/84,,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0139,SITE-02,09/05/24,63.0,122/69,2024-01-01,Invalid or Missing Visit Date
+SUB-0140,SITE-05,,61.0,148/87,2024-01-01,Invalid or Missing Visit Date
+SUB-0141,SITE-03,,70.0,108/92,2024-01-01,Invalid or Missing Visit Date
+SUB-0143,SITE-02,02/11/24,59.0,147/99,2024-01-01,Invalid or Missing Visit Date
+SUB-0144,SITE-03,01/08/24,77.0,157/89,2024-01-01,Invalid or Missing Visit Date
+SUB-0149,SITE-05,04/03/24,111.0,155/76,2024-01-01,Invalid or Missing Visit Date
+SUB-0150,SITE-02,01/10/24,84.0,160/66,2024-01-01,Invalid or Missing Visit Date
+SUB-0150,SITE-03,2024-01-07,106.0,131/78,2024-01-01,Duplicate Patient ID Detected
+SUB-0156,SITE-05,07/22/24,94.0,96/97,2024-01-01,Invalid or Missing Visit Date
+SUB-0159,SITE-03,2024-12-30,83.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0162,SITE-02,2024-03-20,,139/78,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0163,SITE-03,2024-07-07,-10.0,100/80,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0164,SITE-05,2024-03-16,85.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0169,SITE-02,09/24/24,120.0,110/94,2024-01-01,Invalid or Missing Visit Date
+SUB-0172,SITE-05,03/23/24,105.0,138/72,2024-01-01,Invalid or Missing Visit Date
+SUB-0173,SITE-03,2025-02-27,77.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0179,SITE-01,2024-07-26,93.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0181,SITE-04,,83.0,111/84,2024-01-01,Invalid or Missing Visit Date
+SUB-0182,SITE-03,06/12/24,89.0,92/87,,Invalid or Missing Visit Date
+SUB-0184,SITE-04,2024-11-22,78.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0186,SITE-01,2024-12-15,112.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0190,SITE-01,2024-11-06,-10.0,115/95,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0194,SITE-03,2024-02-06,58.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0197,SITE-02,03/06/24,56.0,134/84,2024-01-01,Invalid or Missing Visit Date
+SUB-0202,SITE-05,2025-01-24,,125/84,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0203,SITE-01,01/12/25,,111/66,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0009,SITE-05,2024-07-13,71.0,132/87,2024-01-01,Duplicate Patient ID Detected
+SUB-0025,SITE-01,,73.0,136/98,,Duplicate Patient ID Detected | Invalid or Missing Visit Date
+SUB-0208,SITE-02,02/25/24,85.0,114/71,2024-01-01,Invalid or Missing Visit Date
+SUB-0210,SITE-02,,93.0,93/64,2024-01-01,Invalid or Missing Visit Date
+SUB-0214,SITE-01,2024-01-02,,114/91,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0215,SITE-01,2024-03-21,,140/97,,Heart Rate Out of Biological Bounds
+SUB-0220,SITE-03,2025-01-27,103.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0129,SITE-05,05/01/24,58.0,158/95,2024-01-01,Duplicate Patient ID Detected | Invalid or Missing Visit Date
+SUB-0227,SITE-04,11/05/24,106.0,157/100,2024-01-01,Invalid or Missing Visit Date
+SUB-0229,SITE-03,2024-11-16,82.0,,,Invalid Blood Pressure Format
+SUB-0231,SITE-01,2024-12-14,,129/91,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0236,SITE-01,07/31/24,56.0,137/80,2024-01-01,Invalid or Missing Visit Date
+SUB-0242,SITE-04,11/30/24,57.0,118/90,2024-01-01,Invalid or Missing Visit Date
+SUB-0246,SITE-05,2024-01-17,,109/77,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0254,SITE-02,2024-05-22,75.0,,,Invalid Blood Pressure Format
+SUB-0265,SITE-01,2024-06-28,80.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0271,SITE-05,2024-11-04,,150/73,,Heart Rate Out of Biological Bounds
+SUB-0274,SITE-02,2024-10-30,,144/70,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0275,SITE-03,,59.0,149/93,2024-01-01,Invalid or Missing Visit Date
+SUB-0292,SITE-05,07/02/24,59.0,126/74,2024-01-01,Invalid or Missing Visit Date
+SUB-0137,SITE-03,2024-01-14,120.0,148/87,2024-01-01,Duplicate Patient ID Detected
+SUB-0296,SITE-03,09/14/24,88.0,117/60,2024-01-01,Invalid or Missing Visit Date
+SUB-0299,SITE-04,07/09/24,89.0,104/72,2024-01-01,Invalid or Missing Visit Date
+SUB-0305,SITE-01,,109.0,140/79,2024-01-01,Invalid or Missing Visit Date
+SUB-0307,SITE-05,2024-03-13,,,2024-01-01,Heart Rate Out of Biological Bounds | Invalid Blood Pressure Format
+SUB-0308,SITE-02,02/02/24,93.0,120/86,2024-01-01,Invalid or Missing Visit Date
+SUB-0309,SITE-02,03/14/24,76.0,126/88,2024-01-01,Invalid or Missing Visit Date
+SUB-0322,SITE-02,01/02/25,74.0,90/94,2024-01-01,Invalid or Missing Visit Date
+SUB-0326,SITE-01,2024-04-13,72.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0333,SITE-02,02/11/24,80.0,97/63,2024-01-01,Invalid or Missing Visit Date
+SUB-0334,SITE-04,12/25/24,97.0,125/74,,Invalid or Missing Visit Date
+SUB-0336,SITE-04,,74.0,151/76,2024-01-01,Invalid or Missing Visit Date
+SUB-0337,SITE-01,04/10/24,83.0,155/92,2024-01-01,Invalid or Missing Visit Date
+SUB-0341,SITE-04,04/19/24,96.0,103/68,2024-01-01,Invalid or Missing Visit Date
+SUB-0344,SITE-03,11/03/24,76.0,135/97,2024-01-01,Invalid or Missing Visit Date
+SUB-0347,SITE-05,2024-07-13,70.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0348,SITE-05,2024-02-09,83.0,,,Invalid Blood Pressure Format
+SUB-0350,SITE-03,2024-09-16,70.0,,,Invalid Blood Pressure Format
+SUB-0356,SITE-03,01/12/25,86.0,122/67,2024-01-01,Invalid or Missing Visit Date
+SUB-0359,SITE-05,07/12/24,113.0,100/97,,Invalid or Missing Visit Date
+SUB-0361,SITE-02,2024-03-21,,92/61,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0364,SITE-02,10/18/24,,158/72,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0366,SITE-01,2024-01-23,-10.0,110/80,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0367,SITE-04,02/06/24,75.0,143/60,2024-01-01,Invalid or Missing Visit Date
+SUB-0370,SITE-02,01/17/25,999.0,90/98,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0378,SITE-01,,75.0,93/80,2024-01-01,Invalid or Missing Visit Date
+SUB-0380,SITE-04,04/11/24,88.0,98/79,2024-01-01,Invalid or Missing Visit Date
+SUB-0388,SITE-05,2024-09-28,70.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0394,SITE-03,01/23/24,,107/67,2024-01-01,Invalid or Missing Visit Date | Heart Rate Out of Biological Bounds
+SUB-0395,SITE-01,2024-11-06,999.0,102/76,,Heart Rate Out of Biological Bounds
+SUB-0400,SITE-04,2024-02-23,-10.0,131/98,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0407,SITE-01,02/18/25,57.0,106/73,2024-01-01,Invalid or Missing Visit Date
+SUB-0411,SITE-03,,80.0,127/98,2024-01-01,Invalid or Missing Visit Date
+SUB-0420,SITE-05,,81.0,92/77,2024-01-01,Invalid or Missing Visit Date
+SUB-0423,SITE-03,2024-04-09,99.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0424,SITE-02,,86.0,108/66,2024-01-01,Invalid or Missing Visit Date
+SUB-0425,SITE-04,2024-08-09,,140/82,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0426,SITE-05,,75.0,116/78,2024-01-01,Invalid or Missing Visit Date
+SUB-0434,SITE-03,2024-03-01,,146/61,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0438,SITE-02,2024-10-01,,121/68,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0439,SITE-03,,74.0,95/84,2024-01-01,Invalid or Missing Visit Date
+SUB-0445,SITE-02,01/29/25,94.0,107/60,2024-01-01,Invalid or Missing Visit Date
+SUB-0448,SITE-01,2025-01-25,84.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0449,SITE-05,,99.0,99/84,2024-01-01,Invalid or Missing Visit Date
+SUB-0459,SITE-03,2024-07-19,92.0,,,Invalid Blood Pressure Format
+SUB-0461,SITE-02,,63.0,145/60,2024-01-01,Invalid or Missing Visit Date
+SUB-0468,SITE-01,,68.0,92/93,,Invalid or Missing Visit Date
+SUB-0469,SITE-01,2024-11-02,106.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0302,SITE-04,2024-06-30,111.0,,2024-01-01,Duplicate Patient ID Detected | Invalid Blood Pressure Format
+SUB-0473,SITE-05,2024-02-10,108.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0476,SITE-05,2025-02-10,,97/67,2024-01-01,Heart Rate Out of Biological Bounds
+SUB-0483,SITE-03,2024-03-08,98.0,,2024-01-01,Invalid Blood Pressure Format
+SUB-0484,SITE-02,02/08/24,113.0,99/78,2024-01-01,Invalid or Missing Visit Date
+SUB-0494,SITE-01,06/10/24,72.0,138/68,2024-01-01,Invalid or Missing Visit Date
+SUB-0495,SITE-02,2024-11-30,60.0,,2024-01-01,Invalid Blood Pressure Format
